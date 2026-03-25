@@ -1,0 +1,6 @@
+**/__pycache__/
+*.pyc
+RoboTwin/results/
+RoboTwin/RoboTwin/
+lingbot-va/RoboTwin/
+lingbot-va/visualization/
